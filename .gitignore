@@ -1,0 +1,91 @@
+# --- Python Artifacts ---
+# Byte-code and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Distribution / Packaging
+build/
+dist/
+sdist/
+wheels/
+*.egg-info/
+pip-wheel-metadata/
+
+
+# --- Virtual Environments ---
+# It's recommended to store your dependencies in a requirements.txt or pyproject.toml file instead.
+.env
+.venv
+env/
+venv/
+virtualenv/
+
+
+# --- Machine Learning - Data, Models, and Logs ---
+# CRITICAL: Never commit large datasets or trained models directly to Git.
+
+# Exclude the entire data directory and everything within it.
+data/
+
+# Datasets inside other folders (if any)
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.hdf5
+*.npy
+*.npz
+*.tfrecord
+
+# Trained Models
+models/
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pb
+
+# Logs & Experiment Tracking
+logs/
+*.log
+mlruns/          # MLflow
+wandb/           # Weights & Biases
+
+
+# --- Jupyter Notebooks ---
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+
+# --- Editor & IDE Settings ---
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+
+
+# --- OS Specific Files ---
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+
+# --- Secrets & Local Configuration ---
+# Store secrets and environment variables outside of version control!
+*.env
+local_settings.py
+credentials.json
+.git/
+
+# --- Testing & Coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
